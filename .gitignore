@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+*.log
+.env
+.dev.vars
+seed_data.sql
+seed_templates.js
+*.tar.gz
+*.zip
+.pm2/
